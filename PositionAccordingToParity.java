@@ -45,7 +45,7 @@ class PositionAccordingToParity {
     }
 
     public static void main(String[] args) {
-        int[] arr1 = {1, 2, 3, 4, 5, 6};
+        int[] arr1 = {1, 2, 3, 4, 5, 6}; 
         System.out.println(arrangeOddAndEven(arr1)); 
 
         int[] arr2 = {3, 7, 4, 1};
